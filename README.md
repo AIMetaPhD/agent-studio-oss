@@ -6,6 +6,8 @@ Agent Studio is a local-first web workbench for turning a repeated piece of work
 
 It is not a bot runtime, a scheduler, a chat UI for a generic model, or a YAML generator.
 
+![Agent Studio workbench: a Handoff Evidence Reviewer skill definition with the Interview → Review → Deploy → Verify stage bar and host dossier](docs/screenshots/agent-studio-workbench.png)
+
 > **Version 0.1.0 · MIT · localhost-only.** The server binds to `127.0.0.1` and writes only inside the project directory you choose. It never touches `~/.claude`, `~/.codex`, `~/.gemini`, shell profiles, credentials or permission modes.
 
 ---
