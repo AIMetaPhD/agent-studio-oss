@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <title>Agent Studio — 设计、部署、验证原生 Subagent 与 Skill</title>
+    <meta
+      name="description"
+      content="本地优先的 AI 能力设计工作台：采访需求，生成可审阅定义，适配 Claude Code、Codex、Gemini CLI，并做原生验证。"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div class="noscript">
+        <h1>Agent Studio 需要 JavaScript</h1>
+        <p>
+          这是一个本地交互式工作台：采访、diff 审批、原生调用与证据回放都依赖浏览器脚本。
+          启用 JavaScript 后重新打开 <code>http://127.0.0.1:4317</code>。启动方法见 README。
+        </p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
